@@ -17,3 +17,7 @@ GuestAmount = input("Estimated number of guests: ")
 
 # Obtain signature from Client & Caterer
 print("Both parties must agree to these key details")
+
+
+# started & completed = 4/7/26
+# updated =
