@@ -16,4 +16,4 @@ GuestEndTime = input("Event end time (for guests): ")
 GuestAmount = input("Estimated number of guests: ")
 
 # Obtain signature from Client & Caterer
-print("Both parties agree to these key details")
+print("Both parties must agree to these key details")
